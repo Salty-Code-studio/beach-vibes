@@ -76,11 +76,12 @@ addEventListener('DOMContentLoaded', function () {
 
   <h2>What we collect, and why</h2>
   <p>We use PostHog, an analytics service with servers in the EU, to see how the preview is used: which pages are opened, for how long, the approximate country and city, the type of device and browser, and the page you came from. We use this to follow up on the design and improve it. We do not store your IP address.</p>
+  <p>We also use our own visit counter, hosted at Cloudflare. It sees the same kind of details and emails us when the preview is opened. Those visits are deleted after 90 days.</p>
   <p>If you opened a personal link (one ending in <code>?for=</code> and a name), visits are linked to that name, so we know the person we sent it to has seen the preview. We tell you this when the link opens.</p>
   <p>Our legal basis is legitimate interest: presenting and improving a design proposal.</p>
 
   <h2>No cookies, no recordings</h2>
-  <p>This preview sets no cookies and stores nothing on your device for analytics. We do not record sessions. The sign-up form is a demo and sends nothing.</p>
+  <p>This preview sets no cookies. Our visit counter keeps a temporary visit number in this browser tab, which is gone when you close the tab. We do not record sessions. The sign-up form is a demo and sends nothing.</p>
 
   <h2>How long we keep it</h2>
   <p>Visit data is kept for as long as the design project runs and deleted within 12 months.</p>
@@ -128,5 +129,6 @@ addEventListener('DOMContentLoaded', function () {
     <div class="footer-bottom"><span>© <span data-year>2026</span> Beachvibes Surfshop, Bonaire</span><span><a href="privacy.html">Privacy</a></span></div>
   </div>
 </footer>
+<script defer src="https://demo-doorbell.saltycodestudio-site.workers.dev/d.js" data-demo="beach-vibes" data-off="bv-optout"></script>
 </body>
 </html>
